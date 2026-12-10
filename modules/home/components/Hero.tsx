@@ -36,7 +36,7 @@ const Hero = (): React.ReactElement => {
         <div className="flex flex-1 items-center">
           <div className="max-auto w-full max-w-[1480px] px-6 sm:px-10 lg:px-14  ">
             <div className="max-w-[640px]">
-              <p className="text-overlay-cream/70">
+              <p className=" caption-uppercase text-overlay-cream/70">
                 Software Engineer | Frontend Developer
               </p>
               <h1>
@@ -49,13 +49,19 @@ const Hero = (): React.ReactElement => {
               </p>
               <div className="mt-6 flex flex-wrap gap-3">
                 <Button className="rounded-full bg-amber-600 px-5 py-3">
-                  <Link href="work" className="flex items-center gap-2 whitespace-nowrap">
+                  <Link
+                    href="work"
+                    className="flex items-center gap-2 whitespace-nowrap"
+                  >
                     View Selected Work <ArrowUpRightIcon size={16} />
                   </Link>
                 </Button>
 
                 <Button className="rounded-4xl bg-amber-600 px-5 py-3">
-                  <Link href="work" className="flex items-center gap-2 whitespace-nowrap">
+                  <Link
+                    href="work"
+                    className="flex items-center gap-2 whitespace-nowrap"
+                  >
                     Get in touch <ArrowUpRightIcon size={16} />
                   </Link>
                 </Button>
