@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import QueryProvider from "@/providers/QueryProvider";
-import Navbar from "@/components/layout/Navbar";
+// import Navbar from "@/components/layout/Navbar";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -31,8 +31,8 @@ export default function RootLayout({
     >
       <body>
         <QueryProvider>
-          <Navbar />
-          {children}
+          {/* <Navbar /> */}
+          <main>{children}</main>
         </QueryProvider>
       </body>
     </html>
