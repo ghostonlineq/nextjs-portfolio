@@ -1,6 +1,6 @@
 "use client";
 
-import { Button } from "@base-ui/react";
+import { Button } from "@/components/ui/button";
 import { ArrowUpRightIcon } from "@phosphor-icons/react/ssr";
 import Image from "next/image";
 import Link from "next/link";
