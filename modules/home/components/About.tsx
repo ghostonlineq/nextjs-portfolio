@@ -1,5 +1,7 @@
 "use client";
 
+import Image from "next/image";
+
 export default function AboutSection() {
   const skills = [
     { title: "Frontend", detail: "React, TypeScript, JavaScript, HTML/CSS" },
@@ -34,12 +36,14 @@ export default function AboutSection() {
         <div className="mt-10 grid items-center gap-8 sm:mt-12 md:grid-cols-2 md:gap-10 lg:gap-12">
           {/* Image */}
           <div
-            className="group w-full overflow-hidden rounded-2xl border border-white/10"
+            className="group relative h-[420px] w-full overflow-hidden rounded-2xl border border-white/10 sm:h-[550px]"
           >
-            <img
+            <Image
               src="/assets/about-picture-profile.jpg"
               alt="profile picture"
-              className="h-auto max-h-[550px] w-full object-cover object-center transition-transform duration-500 group-hover:scale-105 sm:h-[550px]"
+              fill
+              sizes="(min-width: 768px) 50vw, 100vw"
+              className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
             />
           </div>
 

@@ -9,13 +9,15 @@ const Projects = (): React.ReactElement => {
   return (
     <section
       id="projects"
-      className="scroll-mt-20 bg-zinc-950 px-5 py-16 text-white sm:px-6 sm:py-20 lg:py-24"
+      className="scroll-mt-20 mx-auto bg-zinc-950 px-5 py-16 text-white sm:px-6 sm:py-20 lg:py-24"
     >
       <div className="mx-auto max-w-7xl">
         <p className="text-sm font-semibold tracking-widest text-cyan-400">
           02 — PROJECTS
         </p>
-        <h2 className="mt-2 text-3xl font-bold text-white sm:text-4xl">Selected work.</h2>
+        <h2 className="mt-2 text-3xl font-bold text-white sm:text-4xl">
+          Selected work.
+        </h2>
         <p className="mt-4 max-w-2xl leading-7 text-gray-400">
           Most of my work is on internal company systems, so the code is
           private. Here is what I built and the tech behind it.
