@@ -69,24 +69,20 @@ const Hero = (): React.ReactElement => {
                 years in insurance claim systems and OCR document processing.`}
               </p>
               <div className="mt-5 flex flex-col gap-3 sm:mt-6 sm:flex-row sm:flex-wrap">
-                <Button className="h-11 w-full rounded-md bg-amber-600 px-5 py-3 text-sm font-medium text-white transition-colors duration-300 hover:bg-amber-500 focus-visible:ring-amber-400/40 sm:w-auto">
-                  <Link
-                    href="#about"
-                    onClick={scrollTo("about")}
-                    className="flex items-center gap-2 whitespace-nowrap"
-                  >
-                    View Selected Work <ArrowUpRightIcon size={16} />
-                  </Link>
+                <Button
+                  type="button"
+                  onClick={scrollTo("projects")}
+                  className="h-11 w-full rounded-md bg-amber-600 px-5 py-3 text-sm font-medium text-white transition-colors duration-300 hover:bg-amber-500 cursor-pointer focus-visible:ring-amber-400/40 sm:w-auto"
+                >
+                  View Selected Work <ArrowUpRightIcon size={16} />
                 </Button>
 
-                <Button className="inline-flex h-11 w-full items-center justify-center rounded-md border border-white/30 bg-transparent px-5 py-3 text-white transition-colors duration-300 hover:border-white/60 hover:bg-white/10 focus-visible:ring-white/40 backdrop-blur-[2px] sm:w-auto">
-                  <Link
-                    href="#contact"
-                    onClick={scrollTo("contact")}
-                    className="flex items-center justify-center gap-2 whitespace-nowrap"
-                  >
-                    Get in touch
-                  </Link>
+                <Button
+                  type="button"
+                  onClick={scrollTo("contact")}
+                  className="inline-flex h-11 w-full items-center justify-center rounded-md border border-white/30 bg-transparent px-5 py-3 text-white transition-colors duration-300 hover:border-white/60 cursor-pointer hover:bg-white/10 focus-visible:ring-white/40 backdrop-blur-[2px] sm:w-auto"
+                >
+                  Get in touch
                 </Button>
               </div>
             </div>
