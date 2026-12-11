@@ -25,7 +25,7 @@ const Hero = (): React.ReactElement => {
   const { poster: posterSrc } = MEDIA["night"];
 
   return (
-    <section className="relative isolate h-svh w-full overflow-hidden text-white bg-overlay-ink">
+    <section className="relative isolate min-h-[560px] h-svh w-full overflow-hidden text-white bg-overlay-ink">
       <div className="absolute inset-0 -z-20">
         {/* Background */}
         <Image
@@ -44,26 +44,24 @@ const Hero = (): React.ReactElement => {
 
       {/* Foreground */}
       <div className="relative z-20 flex h-full flex-col">
-        <div className="h-16 shrink-0 sm:h-20" />
-        <div className="flex flex-1 items-center">
-          <div className="mx-auto w-full max-w-[1480px] px-6 sm:px-10 lg:px-14  ">
+        <div className="h-6 shrink-0 sm:h-16 lg:h-20" />
+        <div className="flex flex-1 items-center py-8 sm:py-12">
+          <div className="mx-auto w-full max-w-[1480px] px-5 sm:px-10 lg:px-14">
             <div className="max-w-[640px]">
-              <p className=" caption-uppercase text-white/70">
+              <p className="caption-uppercase text-white/70">
                 Software Engineer | Frontend Developer
               </p>
-              <h1 className="mt-5 leading-[1.04] tracking-[-0.03em] text-[clamp(2.25rem,4.8vw,4.25rem)]">
-                {/* Text won't be smaller than 2.25rem, won't be bigger than 4.25rem and 
-                in between it scales on the screen width 4.8% */}
+              <h1 className="mt-4 text-[clamp(2rem,9vw,4.25rem)] leading-[1.04] tracking-[-0.03em] sm:mt-5 sm:text-[clamp(2.75rem,6vw,4.25rem)]">
                 Hi, I&apos;m <br />
                 <span className="">{`Krekpon Dokkamklang`}</span>
                 <br />
               </h1>
-              <p className="mt-5 max-w-[560px] text-base leading-[1.6] text-white/85 sm:text-lg">
+              <p className="mt-4 max-w-[560px] text-sm leading-[1.6] text-white/85 sm:mt-5 sm:text-lg">
                 {` I build fast, reliable React and TypeScript web apps, with 5+
                 years in insurance claim systems and OCR document processing.`}
               </p>
-              <div className="mt-6 flex flex-wrap gap-3">
-                <Button className="h-11 rounded-md bg-amber-600 px-5 py-3 text-sm font-medium text-white transition-colors duration-300 hover:bg-amber-500 focus-visible:ring-amber-400/40">
+              <div className="mt-5 flex flex-col gap-3 sm:mt-6 sm:flex-row sm:flex-wrap">
+                <Button className="h-11 w-full rounded-md bg-amber-600 px-5 py-3 text-sm font-medium text-white transition-colors duration-300 hover:bg-amber-500 focus-visible:ring-amber-400/40 sm:w-auto">
                   <Link
                     href="#about"
                     onClick={scrollTo("about")}
@@ -73,9 +71,10 @@ const Hero = (): React.ReactElement => {
                   </Link>
                 </Button>
 
-                <Button className="inline-flex h-11 items-center justify-center rounded-md border border-white/30 bg-transparent px-5 py-3 text-white transition-colors duration-300 hover:border-white/60 hover:bg-white/10 focus-visible:ring-white/40 backdrop-blur-[2px]">
+                <Button className="inline-flex h-11 w-full items-center justify-center rounded-md border border-white/30 bg-transparent px-5 py-3 text-white transition-colors duration-300 hover:border-white/60 hover:bg-white/10 focus-visible:ring-white/40 backdrop-blur-[2px] sm:w-auto">
                   <Link
-                    href="#work"
+                    href="#projects"
+                    onClick={scrollTo("projects")}
                     className="flex items-center justify-center gap-2 whitespace-nowrap"
                   >
                     Get in touch

@@ -120,6 +120,11 @@ html {
   scroll-padding-top: 100px;
 }
 
+body {
+  min-width: 320px;
+  overflow-x: hidden;
+}
+
 @layer components {
   .caption-uppercase {
     font-size: 11px;

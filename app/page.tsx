@@ -4,12 +4,10 @@ import Projects from "@/modules/home/components/Project";
 
 export default function Home() {
   return (
-    <>
-      <main className="relative">
-        <Hero />
-        <AboutSection />
-        <Projects />
-      </main>
-    </>
+    <main className="relative min-w-0">
+      <Hero />
+      <AboutSection />
+      <Projects />
+    </main>
   );
 }

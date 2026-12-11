@@ -1,3 +1,5 @@
+"use client";
+
 export default function AboutSection() {
   const skills = [
     { title: "Frontend", detail: "React, TypeScript, JavaScript, HTML/CSS" },
@@ -16,32 +18,33 @@ export default function AboutSection() {
   ];
 
   return (
-    <section id="about" className="bg-zinc-950 px-6 py-24 text-white">
+    <section
+      id="about"
+      className="scroll-mt-20 bg-zinc-950 px-5 py-16 text-white sm:px-6 sm:py-20 lg:py-24"
+    >
       <div className="mx-auto max-w-7xl">
         <p className="text-sm font-semibold uppercase tracking-widest text-cyan-400">
           01 — About Me
         </p>
 
-        <h2 className="mt-4 text-4xl font-bold md:text-5xl">
+        <h2 className="mt-4 text-3xl font-bold sm:text-4xl md:text-5xl">
           A little about me.
         </h2>
 
-        <div className="mt-12 grid items-center gap-12 md:grid-cols-2">
+        <div className="mt-10 grid items-center gap-8 sm:mt-12 md:grid-cols-2 md:gap-10 lg:gap-12">
           {/* Image */}
           <div
-            className="group w-max overflow-hidden rounded-2xl
-  border border-white/10"
+            className="group w-full overflow-hidden rounded-2xl border border-white/10"
           >
             <img
               src="/assets/about-picture-profile.jpg"
               alt="profile picture"
-              className="h-[550px] w-full object-contain object-center transition-transform
-                         duration-500 group-hover:scale-105"
+              className="h-auto max-h-[550px] w-full object-cover object-center transition-transform duration-500 group-hover:scale-105 sm:h-[550px]"
             />
           </div>
 
           {/* Description */}
-          <div className="rounded-2xl border border-white/10 p-8">
+          <div className="min-w-0 rounded-2xl border border-white/10 p-5 sm:p-7 lg:p-8">
             <h3 className="text-2xl font-semibold">Software Engineer</h3>
 
             <p className="mt-4 leading-7 text-gray-400">

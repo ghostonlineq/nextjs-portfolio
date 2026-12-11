@@ -9,13 +9,13 @@ const Projects = (): React.ReactElement => {
   return (
     <section
       id="projects"
-      className="scroll-mt-20 bg-zinc-950 px-6 py-24 text-white"
+      className="scroll-mt-20 bg-zinc-950 px-5 py-16 text-white sm:px-6 sm:py-20 lg:py-24"
     >
       <div className="mx-auto max-w-7xl">
         <p className="text-sm font-semibold tracking-widest text-cyan-400">
           02 — PROJECTS
         </p>
-        <h2 className="mt-2 text-4xl font-bold text-white">Selected work.</h2>
+        <h2 className="mt-2 text-3xl font-bold text-white sm:text-4xl">Selected work.</h2>
         <p className="mt-4 max-w-2xl leading-7 text-gray-400">
           Most of my work is on internal company systems, so the code is
           private. Here is what I built and the tech behind it.
@@ -25,9 +25,9 @@ const Projects = (): React.ReactElement => {
           {projects.map((p) => (
             <article
               key={p.title}
-              className="flex flex-col rounded-2xl border border-white/10 p-8"
+              className="flex min-w-0 flex-col rounded-2xl border border-white/10 p-5 sm:p-7 lg:p-8"
             >
-              <div className="flex items-start justify-between gap-4">
+              <div className="flex flex-col items-start justify-between gap-3 sm:flex-row sm:gap-4">
                 <div>
                   <h3 className="text-xl font-semibold text-white">
                     {p.title}
