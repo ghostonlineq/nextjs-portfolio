@@ -5,7 +5,7 @@ const Experience = (): React.ReactElement => {
   return (
     <section
       id="experience"
-      className="scroll-mt-20 px-6 py-24 bg-zinc-950 text-white sm:px-6 sm:py-20 lg:py-24"
+      className="scroll-mt-20 px-5 py-16 bg-zinc-950 text-white sm:px-6 sm:py-20 lg:py-24"
     >
       <div className="mx-auto max-w-7xl">
         <p className="text-sm font-semibold tracking-widest text-cyan-400">

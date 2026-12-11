@@ -21,11 +21,19 @@ const Hero = (): React.ReactElement => {
   const scrollTo = (id: string) => (e: React.MouseEvent) => {
     e.preventDefault();
     document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
+    window.history.replaceState(
+      null,
+      "",
+      `${window.location.pathname}${window.location.search}`,
+    );
   };
   const { poster: posterSrc } = MEDIA["night"];
 
   return (
-    <section className="relative isolate min-h-[560px] h-svh w-full overflow-hidden text-white bg-overlay-ink">
+    <section
+      id="hero"
+      className="relative isolate min-h-[560px] h-svh w-full overflow-hidden text-white bg-overlay-ink"
+    >
       <div className="absolute inset-0 -z-20">
         {/* Background */}
         <Image
@@ -73,8 +81,8 @@ const Hero = (): React.ReactElement => {
 
                 <Button className="inline-flex h-11 w-full items-center justify-center rounded-md border border-white/30 bg-transparent px-5 py-3 text-white transition-colors duration-300 hover:border-white/60 hover:bg-white/10 focus-visible:ring-white/40 backdrop-blur-[2px] sm:w-auto">
                   <Link
-                    href="#projects"
-                    onClick={scrollTo("projects")}
+                    href="#contact"
+                    onClick={scrollTo("contact")}
                     className="flex items-center justify-center gap-2 whitespace-nowrap"
                   >
                     Get in touch

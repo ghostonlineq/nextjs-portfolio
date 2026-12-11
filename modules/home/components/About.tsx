@@ -35,9 +35,7 @@ export default function AboutSection() {
 
         <div className="mt-10 grid items-center gap-8 sm:mt-12 md:grid-cols-2 md:gap-10 lg:gap-12">
           {/* Image */}
-          <div
-            className="group relative h-[420px] w-full overflow-hidden rounded-2xl border border-white/10 sm:h-[550px]"
-          >
+          <div className="group relative h-[420px] w-full overflow-hidden rounded-2xl border border-white/10 sm:h-[550px]">
             <Image
               src="/assets/about-picture-profile.jpg"
               alt="profile picture"
