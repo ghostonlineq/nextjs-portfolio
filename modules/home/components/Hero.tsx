@@ -25,7 +25,7 @@ const Hero = (): React.ReactElement => {
   const { poster: posterSrc } = MEDIA["night"];
 
   return (
-    <section className="relative isolate h-svh w-full overflow-hidden text-overlay-cream bg-overlay-ink">
+    <section className="relative isolate h-svh w-full overflow-hidden text-white bg-overlay-ink">
       <div className="absolute inset-0 -z-20">
         {/* Background */}
         <Image
@@ -48,7 +48,7 @@ const Hero = (): React.ReactElement => {
         <div className="flex flex-1 items-center">
           <div className="mx-auto w-full max-w-[1480px] px-6 sm:px-10 lg:px-14  ">
             <div className="max-w-[640px]">
-              <p className=" caption-uppercase text-overlay-cream/70">
+              <p className=" caption-uppercase text-white/70">
                 Software Engineer | Frontend Developer
               </p>
               <h1 className="mt-5 leading-[1.04] tracking-[-0.03em] text-[clamp(2.25rem,4.8vw,4.25rem)]">
@@ -58,7 +58,7 @@ const Hero = (): React.ReactElement => {
                 <span className="">{`Krekpon Dokkamklang`}</span>
                 <br />
               </h1>
-              <p className="mt-5 max-w-[560px] text-base leading-[1.6] text-overlay-cream/85 sm:text-lg">
+              <p className="mt-5 max-w-[560px] text-base leading-[1.6] text-white/85 sm:text-lg">
                 {` I build fast, reliable React and TypeScript web apps, with 5+
                 years in insurance claim systems and OCR document processing.`}
               </p>
