@@ -118,7 +118,7 @@ const EmailMenu = (): React.ReactElement => {
       {open && (
         <ul
           style={{ maxHeight }}
-          className={`absolute left-0 z-30 w-56 space-y-1 overflow-y-auto overscroll-contain rounded-xl border border-white/10 bg-black/80 p-2 backdrop-blur-md ${
+          className={`absolute left-0 z-30 w-56 space-y-1 overflow-y-auto overscroll-contain scroll-smooth rounded-xl border border-white/10 bg-black/80 p-2 backdrop-blur-md ${
             openUp ? "bottom-full mb-2" : "top-full mt-2"
           }`}
         >

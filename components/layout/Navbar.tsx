@@ -4,6 +4,7 @@ import { ListIcon, XIcon } from "@phosphor-icons/react";
 import Link from "next/link";
 import React, { useEffect, useState } from "react";
 import { Button } from "../ui/button";
+import { scrollToSection } from "@/lib/scroll";
 
 const LINKS = [
   { id: "hero", label: "Home" },
@@ -21,7 +22,7 @@ const Navbar = (): React.ReactElement => {
   const [active, setActive] = useState<string>("hero");
 
   const scrollTo = (id: string) => {
-    document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
+    scrollToSection(id);
     setOpen(false);
   };
 

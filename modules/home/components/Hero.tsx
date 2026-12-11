@@ -3,8 +3,8 @@
 import { Button } from "@/components/ui/button";
 import { ArrowUpRightIcon } from "@phosphor-icons/react/ssr";
 import Image from "next/image";
-import Link from "next/link";
 import React from "react";
+import { scrollToSection } from "@/lib/scroll";
 
 const MEDIA = {
   day: {
@@ -20,7 +20,7 @@ const MEDIA = {
 const Hero = (): React.ReactElement => {
   const scrollTo = (id: string) => (e: React.MouseEvent) => {
     e.preventDefault();
-    document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
+    scrollToSection(id);
     window.history.replaceState(
       null,
       "",
